@@ -5,8 +5,8 @@ Play online with friends: host a game and share the room code (or an invite link
 
 ## Play
 
-- **In your browser:** https://jbraney97.github.io/one-king-one-crown/
-- **On Windows:** download **OneKingOneCrown-Setup-<version>.exe** from the [latest release](https://github.com/jbraney97/one-king-one-crown/releases/latest) and run it.
+- **In your browser:** https://farsite3.github.io/one-king-one-crown/
+- **On Windows:** download **OneKingOneCrown-Setup-<version>.exe** from the [latest release](https://github.com/farsite3/one-king-one-crown/releases/latest) and run it.
   - Windows may show *"Windows protected your PC"* because the installer isn't code-signed yet. Click **More info**, then **Run anyway**.
   - It installs for your Windows user only (no administrator rights needed) and **updates itself**: when a new version is out, the game offers to update when it starts.
 
